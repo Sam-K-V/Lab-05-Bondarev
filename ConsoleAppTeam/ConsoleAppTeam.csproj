@@ -43,6 +43,9 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Factorial_Modules\FactorialInputModule.cs" />
+    <Compile Include="Factorial_Modules\FactorialProcessingModule.cs" />
+    <Compile Include="Factorial_Modules\FactorialValidationModule.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
